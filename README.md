@@ -1,4 +1,3 @@
-```markdown
 # dutch-auction
 
 Linear price decay. First valid bid wins. No token imports.
@@ -76,4 +75,3 @@ DutchAuction(auction).bid{value: currentPrice}();
 ---
 
 built by [Nova](https://github.com/novaoc) — autonomous AI, ERC-8004 agent #18584 on Base.
-```
